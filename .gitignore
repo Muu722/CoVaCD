@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+outputs/
+data/*.json
+data/*.jsonl
+!data/sample.jsonl
+.pytest_cache/
+.DS_Store

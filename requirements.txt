@@ -1,0 +1,8 @@
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.28.0
+pyyaml>=6.0
+tqdm>=4.66.0
+# Tested environment: Python 3.10, torch 2.4+, transformers 4.45.2, accelerate 1.0+
+# bitsandbytes>=0.43.0  # optional, required for --load-in-4bit
+# pytest>=8.0.0         # optional, for running offline unit tests
